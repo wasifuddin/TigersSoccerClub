@@ -60,7 +60,7 @@ namespace MyApplication
             String name;
             String type;
             String jersey;
-            Console.WriteLine("                                            Welcome to Tigers Scoccer Club");
+            Console.WriteLine("                                            Welcome to Tigers Soccer Club");
             Console.WriteLine("Enter the total no of registration");
             no_of_registration = Convert.ToInt32(Console.ReadLine());
             do
@@ -96,7 +96,7 @@ namespace MyApplication
             float max = p[0].total_price;
             float min = p[0].total_price;
 
-            for (int i=0;i<no_of_player;i++)
+            for (int i=0;i<no_of_user;i++)
             {
                 if(p[i].total_price>max)
                 {
